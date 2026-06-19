@@ -1,0 +1,1 @@
+"""Pacote da interface gráfica (Tkinter) do Cancelamento de Vales."""
